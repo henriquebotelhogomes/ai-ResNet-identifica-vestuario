@@ -1,0 +1,13 @@
+# Ambientes virtuais
+venv/
+env/
+.env
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+
+# Modelos salvos e imagens geradas localmente
+*.keras
+*.h5
+test_images/

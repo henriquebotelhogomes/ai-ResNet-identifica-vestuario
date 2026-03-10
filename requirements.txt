@@ -1,0 +1,12 @@
+tensorflow>=2.15.0
+gradio
+python-dotenv
+opencv-python
+mlflow
+tf2onnx
+onnx
+matplotlib
+seaborn
+scikit-learn
+scikit-image
+tensorboard
